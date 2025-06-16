@@ -19,3 +19,7 @@ This guide is for anyone who wants to set up and use the pgShooterKit to create 
 This section provides a deep dive into the project's architecture, code, and hardware for those who want to understand how it works.
 
 *   **[General Project Architecture](General-Architecture)**
+
+
+---
+*© 2025 Aedan Diez. All rights reserved.*
