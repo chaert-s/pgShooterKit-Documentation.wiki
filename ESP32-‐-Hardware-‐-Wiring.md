@@ -1,6 +1,6 @@
-# ESP32 Motor Controller
+# ESP32 Hardware & Wiring
 
-This document provides detailed hardware and software specifications for the `pgShooterKit` motor control unit, which is based on the ESP32-WROOM microcontroller.
+This document provides detailed hardware specifications for the `pgShooterKit` motor control unit, which is based on the ESP32-WROOM microcontroller.
 
 ---
 
@@ -60,34 +60,3 @@ IMPORTANT: To make this image appear, you need to:
 4. Update the link below to point to the image file name.
 -->
 ![ESP32 DEVKIT V1 Pinout](https://github.com/chaert-s/pgShooterKit-Documentation/blob/main/sources/board%20pinout.png)
-
----
-
-## 💾 Firmware Specifications
-
-The firmware is built using the Arduino framework for the ESP32.
-
-### 1. Libraries & Dependencies
-
-The following libraries are required to compile the firmware. All have been tested with the specified versions.
-
-| Library               | Version | Author            | Notes                                   |
-| :-------------------- | :------ | :---------------- | :-------------------------------------- |
-| `WiFi.h`              | Internal| Espressif Systems | Used for core networking functions      |
-| `time.h`              | Internal| Espressif Systems |                                         |
-| `esp_task_wdt.h`      | Internal| Espressif Systems | Watchdog Timer                          |
-| `ETH.h`               | Internal| Espressif Systems | For LAN8720 Ethernet connectivity       |
-| `AccelStepper`        | 1.64    | Mike McCauley     | Stepper motor control and acceleration  |
-| `ArduinoJson`         | 7.4.1   | Benoit Baluchon   | For parsing JSON commands (if used)     |
-| `AsyncTCP`            | 3.4.2   | ESP32Async        | Asynchronous TCP networking foundation  |
-| `ESP Async WebServer` | 3.7.7   | ESP32Async        | For handling incoming HTTP commands     |
-
-### 2. Build Environment & Configuration
-
-The project was compiled and uploaded using the following environment:
-
-*   **IDE:** Arduino IDE
-*   **Version:** `2.3.6` (Date: `2025-04-09T11:22:51.016Z`)
-*   **CLI Version:** `1.2.0`
-*   **Board Manager:** `esp32` by Espressif Systems, version `3.2.0`
-*   **Board:** `ESP32-WROOM-DA Module`
