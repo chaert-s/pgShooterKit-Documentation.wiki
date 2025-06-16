@@ -112,6 +112,23 @@ Returns the number of seconds since the ESP32 was last booted.
     ```
 ---
 
+## ⚠️ Special Considerations & Performance
+
+### The Watchdog Timer and Long Moves
+
+The firmware is built for high-performance, non-blocking operation. Understanding how this impacts long-duration movements is critical to prevent unexpected device resets.
+
+> The `AccelStepper` library requires the `stepper.run()` function to be called at a very high frequency (thousands of times per second) to generate smooth, fast motor movements. For this reason, the main `motorControlTask` is designed to be a "busy-loop" that **cannot be paused or delayed** while a motor is in motion.
+
+**The Problem:** The ESP32 has a **Task Watchdog Timer (TWDT)**. This is a safety mechanism that automatically resets the microcontroller if a specific task appears to be "stuck" or unresponsive for too long (typically a few seconds). When you command a very long, continuous motor move, the `motorControlTask` will monopolize its CPU core to service the `stepper.run()` calls. While the task is working correctly, the watchdog can mistake this intense, uninterrupted activity for a frozen task and trigger a hard reset.
+
+**The Solution:**
+
+*   **Break up long moves.** Instead of commanding a single 180-degree turn, send two sequential 90-degree commands.
+*   **As a rule of thumb, avoid commanding single, uninterrupted moves of more than 90 degrees at a time.** This ensures the motor task completes its move before the watchdog timer is triggered, leading to a stable and reliable system.
+
+---
+
 ## Dive Deeper
 
 *   **[Firmware Architecture & Core Concepts](Firmware-Architecture)**
