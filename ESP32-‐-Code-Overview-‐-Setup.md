@@ -1,4 +1,4 @@
-# Firmware Setup & Configuration
+# Setup & Configuration
 
 This guide walks you through setting up the Arduino IDE, installing necessary libraries, and uploading the firmware to your ESP32 board.
 
