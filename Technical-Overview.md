@@ -1,12 +1,12 @@
 # Project Architecture Overview
 
-Welcome, developer! This document provides a high-level overview of the `pgShooterKit` architecture, its core components, and how they interact.
+This document provides a high-level overview of the `pgShooterKit` architecture, its core components, and how they interact.
 
 ---
 
 ## 🗺️ System Diagram
 
-At its core, `pgShooterKit` operates on a distributed model with a main control application and a dedicated hardware controller. Communication occurs over a standard Local Area Network (LAN).
+At its core, `pgShooterKit` operates on a distributed model with a main control application and a dedicated hardware controller. Communication occurs over a standard Local Area Network (LAN) via HTTP `GET` requests.
 
 ```mermaid
 graph TD
@@ -46,7 +46,7 @@ This section summarizes the essential technical requirements and technologies us
 ### Communication Layer
 *   **Physical Link:** Ethernet (via LAN8720 module on ESP32)
 *   **Network:** Both devices must be on the same Local Area Network (LAN).
-*   **Protocol:** HTTP (The ESP32 runs a web server to accept commands).
+*   **Protocol:** HTTP (The ESP32 runs a web server to accept commands via `GET`).
 
 ---
 
