@@ -10,7 +10,7 @@ The core of the motor control system is an **ESP32-WROOM** module. It communicat
 
 ### 1. ESP32 to LAN8720 Ethernet Connection
 
-Proper wiring between the ESP32 and the LAN8720 module is critical for network communication.
+Proper wiring between the ESP32 and the LAN8720 module is as listed below.
 
 | GPIO on ESP32 | LAN8720 Module Pin | Function      |
 | :------------ | :----------------- | :------------ |
@@ -34,7 +34,7 @@ Proper wiring between the ESP32 and the LAN8720 module is critical for network c
 
 ### 2. Motor Connections (via VGA Connector)
 
-The ESP32 sends signals for motor control through a standard VGA connector.
+The ESP32 sends serial signals for motor control through a standard VGA connector.
 
 | VGA Pin | GPIO on ESP32 | Function         |
 | :------ | :------------ | :--------------- |
@@ -60,3 +60,7 @@ IMPORTANT: To make this image appear, you need to:
 4. Update the link below to point to the image file name.
 -->
 ![ESP32 DEVKIT V1 Pinout](https://github.com/chaert-s/pgShooterKit-Documentation/blob/main/sources/board%20pinout.png)
+
+### 3. VGA Board Pinout Reference
+As the VGA Board wiring is slightly unintuitive, the exact use of pins is listed below.
+![VGA Board Front](https://github.com/chaert-s/pgShooterKit-Documentation/blob/main/sources/VGA_front.heic)
