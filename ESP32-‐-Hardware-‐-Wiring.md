@@ -10,7 +10,7 @@ The core of the motor control system is an **ESP32-WROOM** module. It communicat
 
 ### 1. ESP32 to LAN8720 Ethernet Connection
 
-Proper wiring between the ESP32 and the LAN8720 module is as listed below.
+Proper wiring between the ESP32 and the LAN8720 module is as listed below. On the ESP32 DEVKIT V1, GPIO Pins are marked as "D" with the exception of GPIO 17, which is listed as TX2.
 
 | GPIO on ESP32 | LAN8720 Module Pin | Function      |
 | :------------ | :----------------- | :------------ |
