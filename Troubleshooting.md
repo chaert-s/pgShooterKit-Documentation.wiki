@@ -17,6 +17,7 @@ This issue is often caused by a timeout limitation within Canon's official camer
 1.  **Power Cycle the Camera:** The camera only accepts new connections for approximately 5 minutes after it's turned on. Manually turn the camera **off** and then **back on**.
 2.  **Relaunch the Software:** Close and then reopen the `pgShooterKit` application.
 3.  The connection should now be established.
+4. As a final resort, consider the possibility that your cable connecting the camera to your Mac may be faulty.
 
 > **💡 Pro Tip: Improve Signal Integrity**
 > Long USB cables can weaken the signal. If you experience frequent disconnects, route your camera's USB cable through an **externally powered USB hub**. This boosts the signal and provides a more stable connection.
