@@ -6,7 +6,7 @@ To get the best results, improve performance, and ensure the longevity of your h
 
 ### 💾 1. Manage Your Storage Space
 
-Photogrammetry is a data-intensive process. High-resolution source images are key to a great scan, but they require significant storage.
+Photogrammetry is a data-intensive process. High-resolution source images are key to a great scan, but they require significant storage. An average scan will consist of about 300 final images, where each final image consists of about 8 incremental focus images.
 
 *   **Be Aware of File Sizes:** The Canon EOS 5DS R's **50MP** sensor produces very large RAW images, often consuming **up to 70MB per image**.
 *   **Plan Ahead:** A large scan with hundreds or thousands of images can easily exceed **100GB** in total size. Always check that you have sufficient free space on your hard drive before starting a capture session.
